@@ -61,7 +61,7 @@ The database covers the following core business domains:
 
 ## 📐 ER Diagram
 
-![ERD](diagrams/ERD.png)
+![ERD](ERD.png)
 
 Built with [ERDPlus](https://erdplus.com). The diagram includes:
 - Entity types (regular, weak, associative)
@@ -72,7 +72,7 @@ Built with [ERDPlus](https://erdplus.com). The diagram includes:
 
 ## 🗃️ Relational Schema
 
-![Relational Schema](diagrams/RelationalSchema.png)
+![Relational Schema](RelationalSchema.png)
 
 Auto-converted from the ER diagram using ERDPlus, then reviewed and refined for:
 - Accurate primary key and foreign key assignments
@@ -83,10 +83,10 @@ Auto-converted from the ER diagram using ERDPlus, then reviewed and refined for:
 
 ## 🧪 Sample SQL
 
-### Sample Data (`sql/sample_data.sql`)
+### Sample Data (`sample_data.sql`)
 Includes 5–10 rows per table demonstrating realistic data for users, products, orders, and more.
 
-### Example Queries (`sql/queries.sql`)
+### Example Queries (`queries.sql`)
 
 ```sql
 -- Most popular products by order frequency
@@ -120,7 +120,7 @@ JOIN Category c ON pc.Category_ID = c.Category_ID;
 - **Delivery dates must be today or later**
 - Payment card details are **never stored**
 
-Full rules documented in [`docs/business_rules.md`](docs/business_rules.md).
+Full rules documented in [`business_rules.md`](business_rules.md).
 
 ---
 
