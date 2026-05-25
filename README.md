@@ -143,16 +143,8 @@ All tables in the final schema are in **Third Normal Form (3NF)**.
 
 ---
 
-## 📚 Course Context
-
-**Course:** Database Management Systems  
-**Assignment:** Assignment 1 — Data Modeling using ER Diagram and Relational Data Model  
-**Topic:** Reverse-engineering a real e-commerce website into a full relational database design
-
----
-
 ## 👤 Author
 
 <!-- Replace with your name and GitHub username -->
-**Your Name**  
-[github.com/yourusername](https://github.com/yourusername)
+**Sahitya Varanasi**  
+[github.com/Sahityaa05](https://github.com/Sahityaa05)
